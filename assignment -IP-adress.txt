@@ -1,0 +1,4 @@
+curl http://169.254.169.254/latest/meta-data/public-hostname
+http://34.207.242.203:5000 --- backend
+http://34.207.242.203:3000 ----- forntend
+http://34.207.242.203/ ---- final output 

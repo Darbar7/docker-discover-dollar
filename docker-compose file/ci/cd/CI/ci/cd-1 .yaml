@@ -1,0 +1,24 @@
+services:
+  frontend:
+    image: darbar07/frontend      # Now exists!
+    ports:
+      - "3000:80"
+  backend:
+    image: darbar07/backend       # Now exists! 
+    ports:
+      - "5000:80"
+  mongodb:
+    image: mongo:8.0     # Official MongoDB image, no need to build
+    container_name: mongodb
+    restart: always
+
+    ports:
+      - "27017:27017"
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=admin
+      - MONGO_INITDB_ROOT_PASSWORD=password   
+    volumes:
+      - mongodb_data:/data/db
+volumes:
+  mongodb_data:
+    
